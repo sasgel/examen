@@ -1,0 +1,58 @@
+package com.exam.app.api;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.CrossOrigin;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.exam.app.entity.HuEmplsEntity;
+import com.exam.app.service.EmpleadosService;
+
+@RestController
+@RequestMapping("/api/")
+@CrossOrigin
+public class HuApi {
+	
+	@Autowired
+	EmpleadosService emplService;
+
+    @GetMapping
+    public ResponseEntity<List<HuEmplsEntity>> obtenerTodos() {
+        return ResponseEntity.ok(emplService.obtenerTodos());
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<HuEmplsEntity> obtenerPorId(@PathVariable Integer id) {
+        return emplService.obtenerPorId(id)
+            .map(ResponseEntity::ok)
+            .orElse(ResponseEntity.notFound().build());
+    }
+
+    @PostMapping
+    public ResponseEntity<HuEmplsEntity> crear(@RequestBody HuEmplsEntity empleado) {
+        HuEmplsEntity creado = emplService.crear(empleado);
+        return ResponseEntity.status(HttpStatus.CREATED).body(creado);
+    }
+
+    @PutMapping("/{id}")
+    public ResponseEntity<HuEmplsEntity> actualizar(@PathVariable Integer id, @RequestBody HuEmplsEntity empleado) {
+        HuEmplsEntity actualizado = emplService.actualizar(id, empleado);
+        return ResponseEntity.ok(actualizado);
+    }
+
+    @DeleteMapping("/{id}")
+    public ResponseEntity<Void> eliminar(@PathVariable Integer id) {
+    	emplService.eliminar(id);
+        return ResponseEntity.noContent().build();
+    }
+}

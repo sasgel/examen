@@ -1,0 +1,5 @@
+package com.exam.app.api;
+
+public class Auth {
+
+}

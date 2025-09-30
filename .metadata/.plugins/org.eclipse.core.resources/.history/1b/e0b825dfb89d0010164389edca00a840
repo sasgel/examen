@@ -1,0 +1,8 @@
+package com.exam.app.api;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+public class ConsultaMonedaApi {
+	@Autowired
+	private MonedaService monedaService;
+}

@@ -1,0 +1,10 @@
+package com.exam.app.service.impl;
+
+import org.springframework.stereotype.Service;
+
+import com.exam.app.service.EmpleadosService;
+
+@Service
+public class EmpleadosServiceImpl implements EmpleadosService {
+
+}

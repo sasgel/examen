@@ -1,0 +1,5 @@
+# OrdenarisRiskEngine
+
+## Cómo ejecutar
+```bash
+./mvnw spring-boot:run

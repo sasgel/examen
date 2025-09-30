@@ -1,0 +1,30 @@
+package com.exam.app.api;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.exam.app.service.EmpleadosService;
+
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.responses.ApiResponse;
+
+@RestController
+@RequestMapping("/api/")
+public class OtraMoneda {
+	@Autowired
+	EmpleadosService empleadosService;
+	
+	@Operation(summary = "Obtener monedas por Clave de la moneda", description = "Devuelve una lista de las monedas por clave")
+	@ApiResponse(responseCode = "200", description = "Lista de monedas traidas por clave")
+	@GetMapping 
+	public ResponseEntity<List<String>> traerMoneda(RequestParam("moneda") String moneda){
+		return ResponseEntity.ok(empleadosService.obtenerTodos(moneda));
+	}
+
+}

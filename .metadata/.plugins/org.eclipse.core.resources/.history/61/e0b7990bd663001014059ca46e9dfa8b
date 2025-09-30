@@ -1,0 +1,21 @@
+package Codigo;
+
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+
+import java.util.NavigableSet;
+import java.util.Set;
+import java.util.TreeSet;
+
+public class Test {
+	int $7;
+	public static void main(String... args){
+		
+		int k;
+		Test test = new Test();
+		test.$7 = 7;
+		System.out.println(test.$7);
+		System.out.println(k);
+}
+}

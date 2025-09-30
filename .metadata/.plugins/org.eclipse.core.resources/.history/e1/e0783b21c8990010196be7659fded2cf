@@ -1,0 +1,24 @@
+spring.application.name=examen
+springdoc.api-docs.path=/api-docs
+springdoc.swagger-ui.path=/swagger-ui-custom.html
+
+# H2 en memoria
+spring.datasource.url=jdbc:h2:mem:ventures
+spring.datasource.driverClassName=org.h2.Driver
+spring.datasource.username=sa
+spring.datasource.password=test
+
+# JPA
+spring.jpa.database-platform=org.hibernate.dialect.H2Dialect
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+
+# Consola H2
+spring.h2.console.enabled=true
+spring.h2.console.path=/h2-console
+
+# Security
+auth.username=admin
+auth.password=$2a$10$eW5ZxQkzYwK9zX3X8uY9UuYzFzQkzYwK9zX3X8uY9UuYzFzQkzYwK9
+springdoc.api-docs.enabled=false
+springdoc.swagger-ui.path=/docs

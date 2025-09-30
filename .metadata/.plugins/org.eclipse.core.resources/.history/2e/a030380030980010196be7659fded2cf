@@ -1,0 +1,7 @@
+package com.exam.app.service.impl;
+
+import com.exam.app.service.EmpleadosService;
+
+public class EmpleadosServiceImpl implements EmpleadosService {
+
+}

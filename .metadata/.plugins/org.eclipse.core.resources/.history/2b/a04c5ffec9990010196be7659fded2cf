@@ -1,0 +1,16 @@
+package com.exam.app.entity;
+
+import jakarta.persistence.Embeddable;
+import jakarta.persistence.Id;
+import lombok.Data;
+
+@Embeddable
+@Data
+public class HuCatMonedaId {
+	
+	@Id
+	private Integer numCia;
+	
+	@Id
+	private String claveMoneda;
+}

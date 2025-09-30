@@ -1,0 +1,22 @@
+#Motor de Evaluación de Riesgo – Ordenaris
+
+Este proyecto implementa un motor de reglas para evaluar el nivel de riesgo de una empresa en función de su historial de pagos, demandas legales y características del producto solicitado. Está construido con **Spring Boot**, **Java**, y utiliza **H2** como base de datos en memoria para facilitar pruebas y desarrollo.
+
+---
+
+##Cómo ejecutar el motor
+
+1. **Clona el repositorio**  
+   ```bash
+   git clone https://github.com/tu-usuario/ordenaris-risk-engine.git
+   cd ordenaris-risk-engine
+   
+2. **Ejecuta la aplicación**
+	./mvnw spring-boot:run
+   
+##Datos de prueba empresa
+EMPRESA_ID
+- EMP001
+- EMP002
+- EMP003
+- EMP004

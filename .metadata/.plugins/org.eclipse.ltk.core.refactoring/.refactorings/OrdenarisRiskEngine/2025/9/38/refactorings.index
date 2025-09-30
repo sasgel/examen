@@ -1,0 +1,36 @@
+1758386928298	Delete element
+1758387014383	Delete element
+1758389723014	Rename type 'TramitesService'
+1758389737733	Rename type 'TramitesServiceImpl'
+1758389808692	Rename type 'Response'
+1758389934636	Rename type 'SolicitudEvaluacionService'
+1758390058246	Rename type 'RequisitosRequest'
+1758390139903	Delete element
+1758390144856	Delete element
+1758390148846	Delete element
+1758390784878	Delete element
+1758392236878	Rename package 'com.ordenariscapital.app.model'
+1758392287627	Copy package
+1758392295000	Copy package
+1758392300856	Copy package
+1758392439961	Move compilation units
+1758392450229	Move compilation unit
+1758392460095	Move compilation unit
+1758392494978	Move compilation units
+1758392507630	Delete element
+1758392521069	Move compilation units
+1758392528440	Delete elements
+1758392533768	Move compilation unit
+1758392539290	Delete element
+1758392609533	Rename type 'RistEngineApi'
+1758393982254	Rename type 'ReglaEvaluacion'
+1758393991459	Delete element
+1758394024903	Rename type 'ReglaAltaSolicitudVenta'
+1758395981203	Move compilation units
+1758397682280	Rename type 'Empresa'
+1758397789508	Rename compilation unit 'DemanadaLegalEntity.java'
+1758399256272	Rename package 'com.ordenariscapital.app.api.repository'
+1758399264973	Rename package 'com.ordenariscapital.app.api.entity'
+1758399874138	Delete element
+1758400577280	Rename resource 'data.sql'
+1758400621614	Delete element

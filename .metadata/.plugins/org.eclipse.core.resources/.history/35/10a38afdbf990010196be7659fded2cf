@@ -1,0 +1,31 @@
+package com.exam.app.config;
+
+import org.springframework.security.core.userdetails.User;
+import org.springframework.security.core.userdetails.UserDetails;
+import org.springframework.security.core.userdetails.UserDetailsService;
+import org.springframework.security.core.userdetails.UsernameNotFoundException;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.stereotype.Service;
+
+@Service
+public class CustomUserDetailsService implements UserDetailsService {
+
+    private final AuthProperties authProperties;
+
+    public CustomUserDetailsService(AuthProperties authProperties) {
+        this.authProperties = authProperties;
+    }
+
+    @Override
+    public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
+        if (!authProperties.getUsername().equals(username)) {
+            throw new UsernameNotFoundException("Usuario no encontrado: " + username);
+        }
+
+        return User.builder()
+                .username(authProperties.getUsername())
+                .password(new BCryptPasswordEncoder().encode(authProperties.getPassword()))
+                .roles("USER")
+                .build();
+    }
+}

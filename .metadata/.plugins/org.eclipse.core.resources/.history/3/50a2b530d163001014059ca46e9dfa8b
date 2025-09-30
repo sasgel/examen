@@ -1,0 +1,14 @@
+package Codigo;
+
+import java.util.Iterator;
+
+public class Test {
+	public static void main(String[] args) {
+		for(int i=0; i<5; i++) {
+			boolean isTrue = false;
+			if(i==5) {
+				isTrue = true;
+			}
+		}
+	}
+}

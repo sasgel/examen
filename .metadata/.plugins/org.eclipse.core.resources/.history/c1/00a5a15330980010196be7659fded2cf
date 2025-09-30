@@ -1,0 +1,9 @@
+package com.exam.app.service;
+
+public interface EmpleadosService {
+
+	void consultar(Integer id);
+	void guardar();
+	void actualizar();
+	void eliminar()
+}

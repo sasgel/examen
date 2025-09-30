@@ -1,0 +1,19 @@
+package com.exam.app.entity;
+
+import java.io.Serializable;
+
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+import lombok.Data;
+
+@Entity
+@Data
+@Table(name = "HU_CAT_MONEDA")
+public class HuCatMonedaEntity implements Serializable {
+
+	private HuCatMonedaEntity id;
+	private String descripcion;
+	private String simbolo;
+	private String estatu;
+}

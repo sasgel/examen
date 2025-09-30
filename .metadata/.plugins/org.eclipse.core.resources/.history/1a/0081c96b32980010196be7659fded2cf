@@ -1,0 +1,36 @@
+package com.exam.app.service.impl;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.exam.app.repository.EmplsRepository;
+import com.exam.app.service.EmpleadosService;
+
+@Service
+public class EmpleadosServiceImpl implements EmpleadosService {
+
+	@Autowired
+	EmplsRepository empRepo;
+	
+	@Override
+	public void consultar(Integer id) {
+		empRepo.findAll();
+		
+	}
+
+	@Override
+	public void guardar() {
+		empRepo.save(null);
+	}
+
+	@Override
+	public void actualizar() {
+		empRepo.saveAll(null);
+	}
+
+	@Override
+	public void eliminar() {
+		empRepo.delete(null);
+	}
+
+}

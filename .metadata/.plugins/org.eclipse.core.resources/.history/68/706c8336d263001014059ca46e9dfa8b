@@ -1,0 +1,13 @@
+package Codigo;
+
+public class Test {
+	public static void main(String[] args){
+		Integer x = new Integer(12);
+		increate(x);
+		System.out.println(x);
+			
+	}
+	public static void increate(Integer N) {
+		N = new Integer(N.intValue()+ 1);
+	}
+}

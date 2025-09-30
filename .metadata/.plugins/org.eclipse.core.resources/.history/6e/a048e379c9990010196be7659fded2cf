@@ -1,0 +1,5 @@
+package com.exam.app.entity;
+
+public class MonedaId {
+
+}

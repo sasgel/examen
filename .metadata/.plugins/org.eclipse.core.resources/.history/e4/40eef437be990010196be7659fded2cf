@@ -1,0 +1,5 @@
+package com.exam.app.api.dto;
+
+public class AuthResponse {
+
+}

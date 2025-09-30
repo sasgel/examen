@@ -1,0 +1,15 @@
+package com.exam.app.entity;
+
+import java.io.Serializable;
+
+import jakarta.persistence.Embeddable;
+import jakarta.persistence.Id;
+import lombok.Data;
+
+@Embeddable
+@Data
+public class HuCatMonedaId implements Serializable{
+	
+	private Integer numCia;
+    private String claveMoneda;
+}

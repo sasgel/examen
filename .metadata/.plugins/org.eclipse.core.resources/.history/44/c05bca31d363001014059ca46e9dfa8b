@@ -1,0 +1,22 @@
+package Codigo;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import java.util.NavigableSet;
+import java.util.TreeSet;
+
+public class Test {
+	public static void main(String... args){
+		List<Integer> lst = new ArrayList<Integer>();
+		lst.add(34);
+		lst.add(6);
+		lst.add(2);
+		lst.add(8);
+		lst.add(7);
+		lst.add(10);
+		NavigableSet<Integer> nvset = new TreeSet<Integer>(lst);
+System.out.println(nvset.lower(6)+ " " + nvset.higher(6) + " " + nvset.lower(2));
+		
+}
+}
